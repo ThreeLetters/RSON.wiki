@@ -5,7 +5,7 @@ In order to keep RSON as compact as possible, the syntax is mostly only machine 
 Any non raw data (such as objects) are wrapped in brackets. Instead of a comma RSON uses the | key for dividers.
 
 #### For arrays
-Arrays ALLWAYS have an odd number of "|". That is how it knows it is an array. The data is stored in an index fashion like this:
+Arrays ALLWAYS have an even number of "|"s. That is how it knows it is an array. The data is stored in an index fashion like this:
 
 
 ```
@@ -13,7 +13,7 @@ Arrays ALLWAYS have an odd number of "|". That is how it knows it is an array. T
 ```
 
 
-When there is an odd number of items, an extra "|" is added to the end in order to keep the even-odd balance
+When there is an even number of "|"s, an extra "|" is added to the end in order to keep the even-odd balance
 
 
 ```
@@ -63,4 +63,3 @@ Is circular so in RSON it is converted to
 
 
 To any duplicates of it, it marks it as a "]" with a numerical index right by it. The index is the index of the recursive item from left to right. Whenever the compiler reads a "[" it pushes it to an array and whenever a "]" is followed, it gets the value stored in the array.
-
