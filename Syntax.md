@@ -1,5 +1,5 @@
 # Note
-In order to keep RSON as compact as possible, the syntax is mostly machine readable. 
+In order to keep RSON as compact as possible, the syntax is mostly only machine readable. 
 
 ## Syntax
 Any non raw data (such as objects) are wrapped in brackets. Instead of a comma RSON uses the | key for dividers.
