@@ -36,7 +36,7 @@ var object = [
 ]
 console.log(RSON.stringify(objects))
 /*
-{hello|!) {return "test"}}
+{hello|!{) {return "test"}}}
 */
 ```
 
