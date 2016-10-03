@@ -5,7 +5,7 @@ In order to keep RSON as compact as possible, the syntax is mostly only machine 
 Any non raw data (such as objects) are wrapped in brackets. Instead of a comma RSON uses the | key for dividers.
 
 #### For arrays
-Arrays ALLWAYS have an even number of "|"s. That is how it knows it is an array. The data is stored in an index fashion like this:
+Arrays ALWAYS have an even number of "|"s. That is how it knows it is an array. The data is stored in an index fashion like this:
 
 
 ```
