@@ -9,7 +9,7 @@ Arrays ALWAYS have an even number of "|"s. That is how it knows it is an array. 
 
 
 ```
-{item1|item2|item3|item4}
+{item1|item2|item3|item4|item5}
 ```
 
 
@@ -17,7 +17,7 @@ When there is an even number of "|"s, an extra "|" is added to the end in order 
 
 
 ```
-{item1|item2|item3|} // extra | added at end.
+{item1|item2|item3|item4|} // extra | added at end.
 ```
 #### Non-Array Objects
 These objects in RSON always have an odd number of "|". They are twice the length of arrays though. This is so the index could also be stored.
