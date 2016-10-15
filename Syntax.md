@@ -28,7 +28,7 @@ These objects in RSON always have an odd number of "|". They are twice the lengt
 ```
 
 #### Functions
-RSON also stores functions unlike JSON, it is stored in this manner
+RSON also stores functions unlike JSON, it is stored in this manner. To parse it though, you must set the unsafe option to true
 ```
 var object = [
     "hello",
@@ -37,6 +37,10 @@ var object = [
 console.log(RSON.stringify(objects))
 /*
 {hello|!{) {return "test"}}}
+*/
+/*
+You must set the unsafe option on to parse back functions
+var parsed = RSON.parse(rsonresult,true)
 */
 ```
 
